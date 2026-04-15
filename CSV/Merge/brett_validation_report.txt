@@ -1,0 +1,13 @@
+BRETT Validation Report  (2026-04-07 10:40:43)
+======================================================================
+API endpoint used: https://shop.brett-eyewear.com/products.json?limit=250&page={}
+
+Models in CSV:        7
+Matched (API found):  7
+Unmatched (removed):  0
+CSV rows kept:        13
+CSV rows removed:     0
+Typ corrections:      4
+Produktinfo entries:  9
+Catalog updated:      4
+Catalog removed:      0

@@ -1,0 +1,61 @@
+Dick Moby Validation Report  (2026-04-15 10:42:51)
+======================================================================
+
+Models in CSV:        48
+Matched (API found):  48
+Unmatched (removed):  0
+CSV rows kept:        217
+CSV rows removed:     0
+Typ corrections:      133
+Produktinfo entries:  146
+
+MATCHED MODELS:
+----------------------------------------
+  O-ALX                          -> Alexandria - Sand Tortoise           [Korrektur]
+  O-AMST                         -> Amsterdam - Pale Lilac               [Korrektur]
+  O-ANT                          -> Antwerp - Blond Ale                  [Korrektur]
+  O-ARH                          -> Aarhus - Matte Smoked Grey           [Korrektur]
+  O-BEU                          -> Buenos Aires - Olive                 [Korrektur]
+  O-BRCA                         -> Barcelona - Sea Mist                 [Korrektur]
+  O-BRU                          -> Brussels - Ochre Matte Gold          [Korrektur]
+  O-COL                          -> Cologne - Brushed Gun Metal          [Korrektur]
+  O-DGY                          -> Dublin - Brushed Silver              [Korrektur]
+  O-DUR                          -> Durban - Driftwood                   [Korrektur]
+  O-EAS                          -> San Sebastián - Olive                [Korrektur]
+  O-FLR                          -> Florence - Layered Brown             [Korrektur]
+  O-GIJ                          -> Gijon - Dusk Sky                     [Korrektur]
+  O-HEL                          -> Helsinki - Marmalade                 [Korrektur]
+  O-HOS                          -> Hossegor - Brushed White Gold        [Korrektur]
+  O-HUM                          -> Hum - Sea Mist                       [Korrektur]
+  O-LAS                          -> Los Angeles - Pale Lilac             [Korrektur]
+  O-LISB                         -> Lisbon - Desert Sand                 [Korrektur]
+  O-LPZ                          -> La Paz - Brushed Gun Metal           [Korrektur]
+  O-LUC                          -> Lucca - Dusk Sky                     [Korrektur]
+  O-MLA                          -> Malta - Mocca                        [Korrektur]
+  O-NYC                          -> New York - Ruby Reef                 [Korrektur]
+  O-PRG                          -> Prague - Caribbean blue              [Korrektur]
+  O-RAB                          -> Rabat - Sea Mist                     [Korrektur]
+  O-RIG                          -> Riga - Desert Sand                   [Korrektur]
+  O-ROSK                         -> Roskilde - Sea Mist                  [Korrektur]
+  O-SEI                          -> Seignosse - Bay Leaf                 [Korrektur]
+  O-STL                          -> Seattle - Olive                      [Korrektur]
+  O-TKY                          -> Tokyo - Brushed Gun Metal            [Korrektur]
+  O-TSF                          -> Tenerife - Ocean Grey                [Korrektur]
+  O-VCR                          -> Vancouver - Taupe                    [Korrektur]
+  O-VCRL                         -> Vancouver Large - Sea Mist           [Korrektur]
+  O-VIG                          -> Vigo - Desert Sand                   [Korrektur]
+  S-BEU                          -> Buenos Aires - Ocean Foam            [Sonne]
+  S-COL                          -> Cologne - Brushed Gun Metal          [Sonne]
+  S-EAS                          -> San Sebastián - Dark Green           [Sonne]
+  S-EDI                          -> Brighton - Pale Lilac                [Sonne]
+  S-FLR                          -> Florence - Recycled Black            [Sonne]
+  S-LPZ                          -> La Paz - Brushed Gun Metal           [Sonne]
+  S-MAR                          -> Marseille - Champagne                [Sonne]
+  S-NYC                          -> New York - Dark Yellow Tortoise      [Sonne]
+  S-PRT                          -> Perth - Storm Blue                   [Sonne]
+  S-SFE                          -> Santa Fe - Mint Sea Glass            [Sonne]
+  S-SNM                          -> São Paulo - Brushed Copper Penny     [Sonne]
+  S-STL                          -> Seattle - Dark Sand                  [Sonne]
+  S-TKY                          -> Tokyo - Brushed Gun Metal            [Sonne]
+  S-TSF                          -> Tenerife - Kelp                      [Sonne]
+  S-VCR                          -> Vancouver - Matte Smoked Grey        [Sonne]
